@@ -1,0 +1,13 @@
+{
+ "version": "1.5.4",
+ "windows": {
+  "fil": "spel-pc.bin",
+  "bytes": 70412672,
+  "sha": "47a9b7944bd1d35803e78ad4962a25a8e76e2b315ab9b41dd835789b5f10c9a9"
+ },
+ "android": {
+  "fil": "spel-android.bin",
+  "bytes": 61659584,
+  "sha": "e04d4886d7ed378220e1e791498db500c2038e552bf26f95e9dbb1bbe27fb053"
+ }
+}
