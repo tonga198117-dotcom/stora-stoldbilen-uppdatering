@@ -1,0 +1,18 @@
+{
+ "version": "2.2",
+ "windows": {
+  "fil": "spel-pc.bin",
+  "bytes": 79414016,
+  "sha": "c4853213e4ce0a6a3b210d42ba1c14a1466f3750ca7d2caadd42a289c7c0aa2a"
+ },
+ "android": {
+  "fil": "spel-android.bin",
+  "bytes": 94655200,
+  "sha": "1dbcf0abe84eac3988d8647d504485bd7f1c03b8247c110435acda58273a34cd"
+ },
+ "androidtv": {
+  "fil": "spel-androidtv.bin",
+  "bytes": 94659296,
+  "sha": "fcb43cb225c243297adc936563c99c597f895beb21e5b0d59a338b9cde7f64ca"
+ }
+}
